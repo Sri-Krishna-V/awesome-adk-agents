@@ -264,13 +264,10 @@ _Comprehensive guides, tutorials, and educational content_
 
 ### Tutorials & Walkthroughs
 
-- 🟡 [chongdashu/adk-mcp-a2a-crash-course](https://github.com/chongdashu/adk-mcp-a2a-crash-course) - Complete multi-agent system with ADK + A2A + MCP integration, featuring Notion and ElevenLabs with full architecture, testing, and [YouTube](https://www.youtube.com/watch?v=s6-Ofu-uu2k) tutorial (pinned to ADK 1.2).
 - 🟡 [mongodb-developer/MongoDB-ADK-Agents](https://github.com/mongodb-developer/MongoDB-ADK-Agents) - Official MongoDB grocery shopping agent with Atlas Vector Search, updated for ADK 2.x, with a complete dataset and step-by-step setup ([companion article](https://medium.com/google-cloud/build-a-python-ai-agent-in-15-minutes-with-google-adk-and-mongodb-atlas-vector-search-groceries-b6c4af017629)).
 - 🟡 [kweinmeister/agent-design-patterns](https://github.com/kweinmeister/agent-design-patterns) - Executable cookbook of agent architecture patterns using ADK and Gemini, with a published guide.
-- 🟡 [Datascale agent docs tutorial](https://github.com/datascalehq/datascale/tree/main/cookbook/tutorials/agent_docs) - Multi-agent documentation builder with planner and writer agents that analyze codebases and generate structured knowledge bases ([companion article](https://medium.com/gitconnected/building-a-knowledge-base-from-your-codebase-using-google-adk-7508e845bdc1)).
 - 🟢 [meteatamel/adk-demos](https://github.com/meteatamel/adk-demos/) - Collection of demos and tutorials for Google's Agent Development Kit.
 - 🟡 [sokart/adk-walkthrough](https://github.com/sokart/adk-walkthrough) - Step-by-step guides and examples using the open-source Python ADK framework.
-- 🟡 [bhancockio/adk-mcp-tutorial](https://github.com/bhancockio/adk-mcp-tutorial) - Model Context Protocol (both local and remote) with ADK with [YouTube](https://www.youtube.com/watch?v=HkzOrj2qeXI&t=2362s) tutorial.
 - 🟡 [thomas-chong/google-adk-visual-agent-builder-demo](https://github.com/thomas-chong/google-adk-visual-agent-builder-demo) - Complete demo of Google ADK Visual Agent Builder with a multi-agent research system walkthrough.
 - 🟡 [lavinigam-gcp/build-with-adk](https://github.com/lavinigam-gcp/build-with-adk) 🏭 - Design patterns and production-ready architectures for building multi-agent AI systems with Google ADK on Cloud Run, Vertex AI, and AI Studio.
 - 🟡 [Give a Google ADK agent per-user OAuth tools with Scalekit](https://docs.scalekit.com/agentkit/examples/google-adk/) - Scalekit guide to a Gmail-reading ADK agent with per-user OAuth tools, from native ADK tools or a Scalekit MCP server through `McpToolset`. Sample code: [scalekit-inc/google-adk-agent-example](https://github.com/scalekit-inc/google-adk-agent-example).
