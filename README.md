@@ -264,7 +264,7 @@ _Comprehensive guides, tutorials, and educational content_
 
 ### Tutorials & Walkthroughs
 
-- 🟡 [mongodb-developer/MongoDB-ADK-Agents](https://github.com/mongodb-developer/MongoDB-ADK-Agents) - Official MongoDB grocery shopping agent with Atlas Vector Search, updated for ADK 2.x, with a complete dataset and step-by-step setup ([companion article](https://medium.com/google-cloud/build-a-python-ai-agent-in-15-minutes-with-google-adk-and-mongodb-atlas-vector-search-groceries-b6c4af017629)).
+- 🟡 [mongodb-developer/MongoDB-ADK-Agents](https://github.com/mongodb-developer/MongoDB-ADK-Agents) - Official MongoDB grocery shopping agent with Atlas Vector Search, updated for ADK 2.x, with a complete dataset and step-by-step setup.
 - 🟡 [kweinmeister/agent-design-patterns](https://github.com/kweinmeister/agent-design-patterns) - Executable cookbook of agent architecture patterns using ADK and Gemini, with a published guide.
 - 🟢 [meteatamel/adk-demos](https://github.com/meteatamel/adk-demos/) - Collection of demos and tutorials for Google's Agent Development Kit.
 - 🟡 [sokart/adk-walkthrough](https://github.com/sokart/adk-walkthrough) - Step-by-step guides and examples using the open-source Python ADK framework.
