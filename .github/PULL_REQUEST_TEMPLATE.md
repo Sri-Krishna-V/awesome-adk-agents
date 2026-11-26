@@ -19,7 +19,7 @@ Skip this part if the PR does not add or change an entry. Details: [Suggesting a
 - [ ] The line follows `- <level> [<label>](<url>) <🏭> - <Description.>` in the matching section.
 - [ ] The URL appears nowhere else in the README.
 - [ ] Rule 1: it uses Google ADK (or, for an article or tutorial, teaches it).
-- [ ] Rule 2: updated within the last 6 months, not archived.
+- [ ] Rule 2: updated within the last 6 months, not archived. (Article or video: it meets the article and video rules instead of rules 2 and 3.)
 - [ ] Rule 3: its README has setup steps.
 - [ ] Rule 4: it adds something no existing entry covers.
 - [ ] `npx awesome-lint@2.3.0 README.md` reports no errors.

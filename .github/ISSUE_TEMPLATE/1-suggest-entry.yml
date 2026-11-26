@@ -93,7 +93,7 @@ body:
     id: rules
     attributes:
       label: The four rules
-      description: All four must be true. See [Suggesting a List Entry](https://github.com/Sri-Krishna-V/awesome-adk-agents/blob/main/CONTRIBUTING.md#suggesting-a-list-entry).
+      description: All four must be true. For an article or video, rules 2 and 3 mean the article and video rules. See [Suggesting a List Entry](https://github.com/Sri-Krishna-V/awesome-adk-agents/blob/main/CONTRIBUTING.md#suggesting-a-list-entry).
       options:
         - label: "1. It uses Google ADK: `google-adk`, `google.adk`, adk-go, adk-java or adk-js appears in its dependencies or imports (for an article or tutorial: it teaches ADK)."
           required: true
