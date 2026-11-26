@@ -348,11 +348,7 @@ Tutorial examples from [awesome-llm-apps](https://github.com/Shubhamsaboo/awesom
 
 ### Video Content
 
-- 🟢 [Introducing Agent Development Kit (ADK)](https://www.youtube.com/watch?v=zgrOwow_uTQ) - 3-minute product overview shown at launch.
-- 🟢 [Getting started with ADK](https://www.youtube.com/watch?v=44C8u0CDtSo) - "Hello-world" coding session from pip install to first agent.
-- 🟡 [Google Launches an Agent SDK – ADK Deep Dive](https://www.youtube.com/watch?v=G9wnpfW6lZY) - Independent review comparing ADK to other agent SDKs.
 - 🟡 [ADK Community Calls playlist](https://www.youtube.com/playlist?list=PLwi6PfxEP7zZbBPmWiZ8QbPcuKyAY5RR3) - Official monthly ADK community calls: release news, demos and Q&A (latest: [July 2026 – ADK Go 2.0, Agents CLI GA, Managed Agents](https://www.youtube.com/watch?v=-L8ys-nKCWc)).
-- 🟡 [Agent Factory: Agent Evaluation, Practical Tooling, and Multi-Agent Systems](https://cloud.google.com/blog/topics/developers-practitioners/agent-factory-recap-a-deep-dive-into-agent-evaluation-practical-tooling-and-multi-agent-systems) - Google Cloud episode recap on four-layer agent evaluation, golden test cases and the Trace tab in `adk web`, with the [full episode](https://youtu.be/vTjlLiFgFno).
 - 🟢 [Google ADK Course (theailanguage playlist)](https://www.youtube.com/playlist?list=PL6tW9BrhiPTAZts0W5nQS9dbW6VMnLKab) - Community video course ("End-to-end Course 2026") covering ADK fundamentals and advanced topics.
 
 ## 🏆 ADK Hackathons & Challenges
