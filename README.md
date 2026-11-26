@@ -349,7 +349,6 @@ Tutorial examples from [awesome-llm-apps](https://github.com/Shubhamsaboo/awesom
 ### Video Content
 
 - 🟡 [ADK Community Calls playlist](https://www.youtube.com/playlist?list=PLwi6PfxEP7zZbBPmWiZ8QbPcuKyAY5RR3) - Official monthly ADK community calls: release news, demos and Q&A (latest: [July 2026 – ADK Go 2.0, Agents CLI GA, Managed Agents](https://www.youtube.com/watch?v=-L8ys-nKCWc)).
-- 🟢 [Google ADK Course (theailanguage playlist)](https://www.youtube.com/playlist?list=PL6tW9BrhiPTAZts0W5nQS9dbW6VMnLKab) - Community video course ("End-to-end Course 2026") covering ADK fundamentals and advanced topics.
 
 ## 🏆 ADK Hackathons & Challenges
 
