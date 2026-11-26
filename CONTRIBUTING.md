@@ -29,6 +29,15 @@ For example:
 3. Its README has setup steps.
 4. It adds something no existing entry covers.
 
+**Articles and videos** follow these rules instead of rules 2 and 3. They also apply to an article or video linked inside a repository entry.
+
+- Its page shows a publish or updated date within the last 9 months. The later date counts. A playlist needs more than half of its videos from the last 9 months.
+- It teaches ADK 2.x, or it does not depend on an ADK version. A companion repo must not pin ADK below 2.0.
+- It shows ADK code that runs, or an architecture decision backed by code. Release announcements and pseudocode do not count.
+- It is free to read or watch (no member-only posts), and it is in English.
+- "Articles & Best Practices" holds at most 12 entries and "Video Content" at most 8. When a group is full, a new entry replaces a weaker one.
+- Each of these groups holds at most 2 entries on one topic and at most 2 by one author or channel.
+
 No fork? Use the [Suggest an entry](https://github.com/Sri-Krishna-V/awesome-adk-agents/issues/new?template=1-suggest-entry.yml) issue form instead: the maintainer checks the suggestion and writes the line.
 
 Not sure your project meets these rules yet? Post it in [Show your ADK project](https://github.com/Sri-Krishna-V/awesome-adk-agents/discussions/new?category=show-your-adk-project) first. A project post is not an entry.
@@ -48,7 +57,7 @@ Not sure your project meets these rules yet? Post it in [Show your ADK project](
 
 **Checks on your PR:** the lint check runs awesome-lint, and the entry check tests each line you add: its links must open, and a GitHub repo must not be archived and must have a push in the last 6 months. If a check shows a red ✗, open its details to see what to fix.
 
-**Removal:** maintainers remove entries whose links 404, archived repos, and projects with no commits in 12+ months that are broken or built on pre-1.0 ADK.
+**Removal:** maintainers remove entries whose links 404, archived repos, and projects with no commits in 12+ months that are broken or built on pre-1.0 ADK. They also remove articles and videos that are more than 9 months old.
 
 ### Adding a New Agent
 
