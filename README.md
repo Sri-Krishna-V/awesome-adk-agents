@@ -344,8 +344,6 @@ Tutorial examples from [awesome-llm-apps](https://github.com/Shubhamsaboo/awesom
 - 🟡 [Hill-Climbing Agent Quality with Agents CLI Evaluation](https://developers.googleblog.com/hill-climbing-agent-quality-with-agents-cli-evaluation/) - Baseline evals, regression checks, model comparison, nightly runs and automated prompt tuning with Agents CLI.
 - 🟡 [Build Cross-Language Multi-Agent Team with ADK and A2A](https://developers.googleblog.com/build-cross-language-multi-agent-team-with-google-agent-development-kit-and-a2a/) - Python extraction agent plus Go compliance validator orchestrated over A2A with a manual-review fallback.
 - 🔴 [Build zero-trust AI agents with Google's Agent Development Kit](https://developers.googleblog.com/build-zero-trust-ai-agents-with-googles-agent-development-kit/) - Prompt-injection-resistant agent with signed database writes, gVisor sandboxing and deterministic checks in CI.
-- 🟢 [Building Collaborative AI: A Developer's Guide to Multi-Agent Systems with ADK](https://cloud.google.com/blog/topics/developers-practitioners/building-collaborative-ai-a-developers-guide-to-multi-agent-systems-with-adk) - LLM, workflow and custom agents, sub-agents vs AgentTool, and state, with companion videos and a sample repo.
-- 🟡 [ADK Architecture: When to Use Sub-Agents versus Agents as Tools](https://cloud.google.com/blog/topics/developers-practitioners/where-to-use-sub-agents-versus-agents-as-tools) - Essential architectural guide with decision matrix for choosing between sub-agents and agent tools, featuring real-world use cases (data agents, travel planners) and best practices for multi-agent systems.
 
 **Community articles:**
 
