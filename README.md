@@ -43,6 +43,7 @@ _Google's official ADK repositories and the protocol ADK builds on_
 - [google/agents-cli](https://github.com/google/agents-cli) - CLI and skills that let a coding agent scaffold, evaluate, deploy and observe ADK agents on Google Cloud; successor to Agent Starter Pack.
 - [google/adk-python-community](https://github.com/google/adk-python-community) - Community-contributed ADK tools, service integrations and deployment scripts (`pip install google-adk-community`).
 - [a2aproject/A2A](https://github.com/a2aproject/A2A) - The Agent2Agent open protocol (v1.0) for interoperable agents, supported natively by ADK.
+- [SpecStream](https://specstream.ai) - Live web search and page extraction API for AI agents ($1/1,000 fast searches, $0.80/1,000 pages) plus hosted MCP server and Google Custom Search compatible route.
 
 ## 🍳 Official Recipes
 
