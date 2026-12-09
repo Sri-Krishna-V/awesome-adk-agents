@@ -209,7 +209,6 @@ _Agents built by the maintainer of this list._
 - 🟡 [AI Trends Analysis Pipeline](https://github.com/Astrodevil/ADK-Agent-Examples/tree/main/analyzer_agent) - Comprehensive AI analysis pipeline using Exa Search, Tavily Search, Firecrawl and Nebius AI.
 - 🟡 [Job Finder Agent](https://github.com/Astrodevil/ADK-Agent-Examples/tree/main/jobfinder_agent) - Sequential Agent using Mistral OCR, Linkup API and Nebius AI.
 - 🟢 [Email ADK Agent](https://github.com/Astrodevil/ADK-Agent-Examples/tree/main/email_adk_agent) - Email management and automation agent using Resend API.
-- 🟡 [serkanh/sre-bot](https://github.com/serkanh/sre-bot) 🏭 - SRE/DevOps bot built on Google ADK for intelligent infrastructure management and incident response.
 - 🟡 [sreekarrs/JobSearch-Agent](https://github.com/sreekarrs/JobSearch-Agent) 🏭 - Job search automation built around a LinkedIn scraper, with ADK agents that parse job details and generate tailored CVs and cover letters; Docker and deploy workflow included.
 - 🟡 [akajammythakkar/adk_hiring_agent](https://github.com/akajammythakkar/adk_hiring_agent) - AI-powered hiring agent using Google ADK and Gemini to analyze resumes, assess skills, and match candidates via multi-agent collaboration.
 - 🟡 [Anubhob435/Ai-Agents-EditorHouse](https://github.com/Anubhob435/Ai-Agents-EditorHouse) - Multi-agent book creation system using Google ADK that plans, writes, edits, illustrates, and compiles complete books from a single topic prompt with MongoDB metadata tracking.
