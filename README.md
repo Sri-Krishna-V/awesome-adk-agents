@@ -359,6 +359,11 @@ Tutorial examples from [awesome-llm-apps](https://github.com/Shubhamsaboo/awesom
 - 🟡 [ADK Community Calls playlist](https://www.youtube.com/playlist?list=PLwi6PfxEP7zZbBPmWiZ8QbPcuKyAY5RR3) - Official monthly ADK community calls: release news, demos and Q&A (latest: [October 2026 – Gemini 4 Argon in ADK, Model Consult, Skill Lifecycle](https://www.youtube.com/watch?v=hdcVOXKMpIY)).
 - 🟡 [Graph Engineering with ADK](https://www.youtube.com/watch?v=Mzr7byMFy_4) - Builds a marathon workflow in ADK 2 with fan-out, join nodes and routers, then compares static and dynamic graphs.
 - 🟡 [Build a real-time voice AI agent with Google ADK and Gemini Live API](https://www.youtube.com/watch?v=yQEKMsCtsmE) - Shows an ADK Agent, Runner and in-memory Session streaming audio both ways through LiveRequestQueue, with send_realtime versus send_content.
+- 🟢 [Build Your First Google ADK Agent: Setup, LiteLLM Swapping & Web UI](https://www.youtube.com/watch?v=gFA9fKOOqhc) - Installs ADK 2, builds a first agent, swaps models through LiteLLM and tests in the web UI, using 2.12.0 code.
+- 🟡 [Google ADK Internals: Sessions, Runners & Event-Driven Architecture](https://www.youtube.com/watch?v=Z1F5pw2GwLA) - Explains the ADK Runner, Session and event stream behind adk web, covering session IDs, user IDs and state.
+- 🟡 [Deploy Google ADK Agents to Agent Runtime (Agent Platform)](https://www.youtube.com/watch?v=O-VqzvXV99A) - Deploys an ADK agent to Agent Runtime with ADK CLI, then tests it in the Playground using a BigQuery sample.
+- 🟡 [Google ADK Evaluations Explained: Test & Evaluate AI Agents](https://www.youtube.com/watch?v=XNX-H7TrTXc) - Covers ADK evaluation: eval sets, test cases, quality criteria and checking agent responses, following the adk.dev evaluation guide.
+- 🔴 [Build AI Agents For Scale: Google ADK, Temporal & Supermemory](https://www.youtube.com/watch?v=XpGlLdJNz7Y) - Builds a GitHub Actions failure-triage agent on ADK 2.12 with Temporal durable execution, Supermemory recall and local Gemma 4.
 
 ## 🏆 ADK Hackathons & Challenges
 
