@@ -344,7 +344,6 @@ Tutorial examples from [awesome-llm-apps](https://github.com/Shubhamsaboo/awesom
 - 🟡 [Build Cross-Language Multi-Agent Team with ADK and A2A](https://developers.googleblog.com/build-cross-language-multi-agent-team-with-google-agent-development-kit-and-a2a/) - Python extraction agent plus Go compliance validator orchestrated over A2A with a manual-review fallback.
 - 🔴 [Build zero-trust AI agents with Google's Agent Development Kit](https://developers.googleblog.com/build-zero-trust-ai-agents-with-googles-agent-development-kit/) - Prompt-injection-resistant agent with signed database writes, gVisor sandboxing and deterministic checks in CI.
 
-
 ### Video Content
 
 - 🟡 [ADK Community Calls playlist](https://www.youtube.com/playlist?list=PLwi6PfxEP7zZbBPmWiZ8QbPcuKyAY5RR3) - Official monthly ADK community calls: release news, demos and Q&A (latest: [October 2026 – Gemini 4 Argon in ADK, Model Consult, Skill Lifecycle](https://www.youtube.com/watch?v=hdcVOXKMpIY)).
