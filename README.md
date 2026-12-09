@@ -357,6 +357,8 @@ Tutorial examples from [awesome-llm-apps](https://github.com/Shubhamsaboo/awesom
 ### Video Content
 
 - 🟡 [ADK Community Calls playlist](https://www.youtube.com/playlist?list=PLwi6PfxEP7zZbBPmWiZ8QbPcuKyAY5RR3) - Official monthly ADK community calls: release news, demos and Q&A (latest: [October 2026 – Gemini 4 Argon in ADK, Model Consult, Skill Lifecycle](https://www.youtube.com/watch?v=hdcVOXKMpIY)).
+- 🟡 [Graph Engineering with ADK](https://www.youtube.com/watch?v=Mzr7byMFy_4) - Builds a marathon workflow in ADK 2 with fan-out, join nodes and routers, then compares static and dynamic graphs.
+- 🟡 [Build a real-time voice AI agent with Google ADK and Gemini Live API](https://www.youtube.com/watch?v=yQEKMsCtsmE) - Shows an ADK Agent, Runner and in-memory Session streaming audio both ways through LiveRequestQueue, with send_realtime versus send_content.
 
 ## 🏆 ADK Hackathons & Challenges
 
