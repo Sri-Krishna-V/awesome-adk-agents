@@ -254,6 +254,7 @@ _Comprehensive guides, tutorials, and educational content_
 - 🟡 [bhancockio/agent2agent](https://github.com/bhancockio/agent2agent) - Brandon Hancock's crash course on agent-to-agent (A2A) communication with ADK. Needs `a2a-sdk<1`.
 - 🟡 [arjunprabhulal/google-adk-masterclass](https://github.com/arjunprabhulal/google-adk-masterclass) - 20-module masterclass covering ADK basics through advanced topics including MCP, Vertex AI, and production deployment.
 - 🟡 [omerbsezer/Fast-LLM-Agent-MCP](https://github.com/omerbsezer/Fast-LLM-Agent-MCP) - Comprehensive resource covering LLMs, RAG, fine-tuning, agents, MCP, and Google ADK both theoretically and practically with reference documents.
+- 🟢 [campusx-official/google-adk-course](https://github.com/campusx-official/google-adk-course) - Companion code for the CampusX ADK course: tools, MCP, sessions, state, memory, callbacks, streaming and graph workflows on ADK 2.12.
 
 ### Official Hands-on Learning
 
