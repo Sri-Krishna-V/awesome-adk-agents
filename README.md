@@ -346,6 +346,13 @@ Tutorial examples from [awesome-llm-apps](https://github.com/Shubhamsaboo/awesom
 - 🔴 [Step by Step guide: Build a Voice Agent That Never Goes Silent using ADK](https://developers.googleblog.com/step-by-step-guide-build-a-voice-agent-that-never-goes-silent-using-adk/) - Streaming tools, background execution and response_scheduling keep a Gemini Live voice agent talking while slow tool calls run.
 - 🟡 [How to Evaluate Live & Voice Agents in ADK](https://developers.googleblog.com/how-to-evaluate-live-voice-agents-in-adk/) - Evaluates a live voice agent with fixed scenarios, user personas and ADK Web inspection, using ADK 2 Workflow imports.
 
+**Community articles:**
+
+- 🔴 [Google Cloud CLI Remote MCP Server (Part 3): Human-in-the-Loop (HITL) Cloud Remediation on Cloud Run](https://medium.com/google-cloud/google-cloud-cli-remote-mcp-server-part-3-human-in-the-loop-hitl-cloud-remediation-on-cloud-cb4b7bcee23f) - Six-node ADK 2 Workflow pauses for approval with RequestInput and resumes through VertexAiSessionService on Cloud Run, with timeout handling.
+- 🟡 [Upgrading Google ADK to 2.0 on a Cloud SQL Postgres Backend: The Three Things That Bit Us](https://dev.to/toyama0919/upgrading-google-adk-to-20-on-a-cloud-sql-postgres-backend-the-three-things-that-bit-us-43ff) - Covers the asyncpg URL change, new event columns that cause silent 500 errors, and the optional v1 schema migration.
+- 🟡 [Google ADK 2.0 Tutorial (#3d): Application DB & user: State](https://medium.com/google-cloud/adk2-0-101-3d-application-db-user-state-072863c8b843) - Keeps Firestore user data apart from the ADK session store and hydrates user: state with a dual-write update pattern.
+- 🔴 [ADK Agent Identity on Google Cloud: Separate Identities, Separate Blast Radius](https://medium.com/google-cloud/adk-agent-identity-on-google-cloud-separate-identities-separate-blast-radius-607fce4c0b76) - Gives each Cloud Run ADK agent its own service account, then tests delegation and traces to show the blast radius.
+
 ### Video Content
 
 - 🟡 [ADK Community Calls playlist](https://www.youtube.com/playlist?list=PLwi6PfxEP7zZbBPmWiZ8QbPcuKyAY5RR3) - Official monthly ADK community calls: release news, demos and Q&A (latest: [October 2026 – Gemini 4 Argon in ADK, Model Consult, Skill Lifecycle](https://www.youtube.com/watch?v=hdcVOXKMpIY)).
