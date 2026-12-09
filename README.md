@@ -85,6 +85,8 @@ _Google ADK recipes repository (formerly adk-samples) - educational and demonstr
 - 🟡 [Retail Product Search](https://github.com/google/adk-recipes/tree/main/contrib/python/retail-product-search) - Semantic product search agent using Vector Search 2.0 and BigQuery, deployable to Agent Runtime, Gemini Enterprise, or Cloud Run.
 - 🟡 [Retail Virtual Try-On](https://github.com/google/adk-recipes/tree/main/contrib/python/retail-virtual-tryon) - Virtual try-on agent producing still images with Gemini image models and 8-second catwalk videos with Veo.
 - 🟡 [Staged UI Widgets](https://github.com/google/adk-recipes/tree/main/contrib/python/staged-ui-widgets) - Shopping agent that renders A2UI widgets (product cards, comparison tables, timelines, charts) by staging payloads in session state and emitting them in one after-agent callback.
+- 🟡 [Code Security Fixer](https://github.com/google/adk-recipes/tree/main/contrib/python/code-security-fixer) 🏭 - ADK 2.0 graph workflow where Gemini proposes patches and a Bandit-plus-tests validator keeps only fixes, shown on Django path-traversal CVEs.
+- 🟡 [Evolutionary LLM Optimizer](https://github.com/google/adk-recipes/tree/main/contrib/python/evolutionary-llm-optimizer) 🏭 - ADK 2.0 workflow where Gemini proposes cheaper SQL rewrites and a sandboxed verifier proves identical results and meters bytes scanned on DuckDB or BigQuery.
 
 ### Other Language Recipes
 
