@@ -202,6 +202,8 @@ _Agents built by the maintainer of this list._
 
 - 🟡 [vectorize-io/hindsight](https://github.com/vectorize-io/hindsight) - Agent memory that learns; its ADK integration implements `BaseMemoryService` (retain on session end, recall on search) plus explicit tool wrappers.
 - 🟡 [Memanto ADK memory service](https://github.com/moorcheh-ai/memanto/tree/main/integrations/google-adk) - Drop-in ADK memory service that extracts typed memories (preferences, facts, decisions) from turns, replacing `InMemoryMemoryService`.
+- 🟡 [Zep ADK integration](https://github.com/getzep/zep/tree/main/integrations/adk) - Long-term memory for ADK agents through the `zep-adk` package: a graph search tool and `ZepMemoryService`, in Python, TypeScript and Go.
+- 🟡 [neo4j-labs/agent-memory](https://github.com/neo4j-labs/agent-memory) - Graph-native agent memory on Neo4j; its `google-adk` extra provides `Neo4jMemoryService`, an ADK 2.x memory service, with a demo app.
 - 🟡 [achetronic/adk-utils-go](https://github.com/achetronic/adk-utils-go) 🏭 - Go utilities for ADK: OpenAI and Anthropic model clients, Redis sessions, PostgreSQL + pgvector long-term memory, filesystem artifacts and a context-window guard plugin.
 - 🟡 [ADK Career Coach Agent with Memory](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_llm_apps/llm_apps_with_memory_tutorials/adk_career_coach_agent_memory) - Streamlit career coach where an ADK orchestrator routes to resume, interview, skills and salary sub-agents, with Mem0 and Qdrant memory.
 
