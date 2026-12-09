@@ -165,6 +165,7 @@ _Agents built by the maintainer of this list._
 
 - 🟡 [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) - The AG-UI agent-to-frontend protocol; its ADK middleware (Python, JS, TypeScript) streams ADK agents to AG-UI clients.
 - 🟡 [CopilotKit/CopilotKit](https://github.com/CopilotKit/CopilotKit) - Frontend stack for agents and generative UI, with an ADK + Angular starter (`examples/integrations/adk-angular`).
+- 🟡 [a2ui-project/a2ui](https://github.com/a2ui-project/a2ui) - Open protocol for agent-generated native UIs, with an `a2ui-adk` Python package and an ADK restaurant-finder sample served over A2A.
 - 🟡 [trendmicro/adk-agui-middleware](https://github.com/trendmicro/adk-agui-middleware) - Python middleware bridging Google ADK agents with the AG-UI protocol via Server-Sent Events for real-time agent interactions in frontend applications.
 - 🟡 [neo-fetch/draw-your-agents](https://github.com/neo-fetch/draw-your-agents) - Browser-based visual builder that compiles drag-and-drop agent graphs (or draw.io XML) into runnable ADK 2.0 graph-workflow projects, or LangGraph (AGPL-3.0).
 - 🔴 [Atmosphere/atmosphere](https://github.com/Atmosphere/atmosphere) - Portable JVM agent runtime whose `atmosphere-adk` module bridges ADK Java agent streams to WebSocket, SSE and gRPC clients.
