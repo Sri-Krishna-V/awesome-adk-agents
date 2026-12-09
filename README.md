@@ -241,7 +241,7 @@ _Comprehensive guides, tutorials, and educational content_
 
 ### Quickstart Courses
 
-- 🟡 [bhancockio/agent2agent](https://github.com/bhancockio/agent2agent) - Brandon Hancock's crash course on agent-to-agent (A2A) communication with ADK with [YouTube](https://www.youtube.com/watch?v=mFkw3p5qSuA&t=172s) tutorial.
+- 🟡 [bhancockio/agent2agent](https://github.com/bhancockio/agent2agent) - Brandon Hancock's crash course on agent-to-agent (A2A) communication with ADK. Needs `a2a-sdk<1`.
 - 🟡 [arjunprabhulal/google-adk-masterclass](https://github.com/arjunprabhulal/google-adk-masterclass) - 20-module masterclass covering ADK basics through advanced topics including MCP, Vertex AI, and production deployment.
 - 🟡 [omerbsezer/Fast-LLM-Agent-MCP](https://github.com/omerbsezer/Fast-LLM-Agent-MCP) - Comprehensive resource covering LLMs, RAG, fine-tuning, agents, MCP, and Google ADK both theoretically and practically with reference documents.
 
