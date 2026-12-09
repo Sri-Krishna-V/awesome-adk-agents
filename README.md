@@ -642,8 +642,4 @@ To add or fix an entry, open a pull request. For a broken or outdated entry, ope
 
 Entries were last re-checked against ADK 2.x in November 2026.
 
-Related lists:
-
-- [tsubasakong/awesome-google-adk](https://github.com/tsubasakong/awesome-google-adk) - Another community-curated list of Google ADK resources (last updated May 2025).
-
 Credits: the Google ADK team for the framework, Brandon Hancock for educational content and tutorials, and community contributors for projects and improvements.
