@@ -148,6 +148,8 @@ _Agents built by the maintainer of this list._
 
 - 🟡 [derailed-dash/rickbot-adk](https://github.com/derailed-dash/rickbot-adk) 🏭 - Multi-personality chatbot with FastAPI backend, Next.js UI, OAuth, and multi-agent RAG/search architecture.
 - 🔴 [kweinmeister/agentic-trading](https://github.com/kweinmeister/agentic-trading) 🏭 - Trading simulation where an AlphaBot trading agent and a RiskGuard risk agent talk over A2A, with Dockerfiles and Cloud Build configs. Informational only.
+- 🔴 [achetronic/magec](https://github.com/achetronic/magec) 🏭 - Go multi-agent platform whose visual flow graphs compile to ADK 2 workflow agents, with voice and Telegram clients, A2A and Docker Compose.
+- 🔴 [K-Dense-AI/agentic-data-scientist](https://github.com/K-Dense-AI/agentic-data-scientist) - Data science workflow on ADK 2.5 that plans, runs analysis through Claude Code, validates against success criteria and revises the plan; installs as a CLI.
 - 🟡 [seehiong/adk-web-multi-agent](https://github.com/seehiong/adk-web-multi-agent) - Multi-agent system with Google ADK and OpenRouter models coordinating specialist agents to query PostgreSQL (via MCP Toolbox) and Data Commons.
 - 🟡 [Self-Improving Agent Skills](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/self-improving-agent-skills) - Three ADK agents execute, analyze and mutate an agent skill in a loop, with a FastAPI backend and Next.js UI.
 
