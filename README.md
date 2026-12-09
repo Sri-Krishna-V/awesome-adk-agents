@@ -255,6 +255,7 @@ _Comprehensive guides, tutorials, and educational content_
 
 - 🟢 [Google ADK Codelabs](https://codelabs.developers.google.com/?text=ADK) - Interactive, guided tutorials with hands-on coding exercises from Google.
 - 🟡 [ADK 2 Orchestration: Graph, Collaborative & Dynamic Workflows](https://codelabs.developers.google.com/adk2/instructions) - About 50-minute Colab codelab teaching ADK 2.0 graph, collaborative (chat, single-turn, task) and dynamic workflows by building a race-day coach, one runnable step at a time.
+- 🔴 [Long-Running Agents with ADK 2 — triggers, resumable runs, workflows and a human in the loop](https://codelabs.developers.google.com/codelabs/long-running-agents/instructions) - Six chapters on triggers, memory, event compaction, LongRunningFunctionTool resumability, tool callbacks and Workflow interrupts that pause for a person.
 - 🟢 [Build Your First ADK Agent Workforce](https://cloud.google.com/blog/topics/developers-practitioners/build-your-first-adk-agent-workforce) - Learning path with 3 official codelabs: building autonomous agents, empowering agents with tools, and orchestrating multi-agent systems.
 - 🟡 [Building ADK Agents with Skills and Tools (Next '26 Developer Keynote)](https://codelabs.developers.google.com/next26/dev-keynote/building-agents-with-skills) - Codelab building a marathon-planner agent with a modular prompt, `SkillToolset` and Google Maps MCP tools, tested in `adk web` and deployed to Agent Runtime.
 - 🟡 [Building a Multi-Agent System using Gemini and Gemma models](https://codelabs.developers.google.com/next26/multi-agent-system) - Researcher, Judge, Content Builder and Orchestrator agents wired with workflow agents, `RemoteA2aAgent` and a Gemma model on a Cloud Run GPU.
@@ -343,11 +344,26 @@ Tutorial examples from [awesome-llm-apps](https://github.com/Shubhamsaboo/awesom
 - 🟡 [Hill-Climbing Agent Quality with Agents CLI Evaluation](https://developers.googleblog.com/hill-climbing-agent-quality-with-agents-cli-evaluation/) - Baseline evals, regression checks, model comparison, nightly runs and automated prompt tuning with Agents CLI.
 - 🟡 [Build Cross-Language Multi-Agent Team with ADK and A2A](https://developers.googleblog.com/build-cross-language-multi-agent-team-with-google-agent-development-kit-and-a2a/) - Python extraction agent plus Go compliance validator orchestrated over A2A with a manual-review fallback.
 - 🔴 [Build zero-trust AI agents with Google's Agent Development Kit](https://developers.googleblog.com/build-zero-trust-ai-agents-with-googles-agent-development-kit/) - Prompt-injection-resistant agent with signed database writes, gVisor sandboxing and deterministic checks in CI.
+- 🔴 [Step by Step guide: Build a Voice Agent That Never Goes Silent using ADK](https://developers.googleblog.com/step-by-step-guide-build-a-voice-agent-that-never-goes-silent-using-adk/) - Streaming tools, background execution and response_scheduling keep a Gemini Live voice agent talking while slow tool calls run.
+- 🟡 [How to Evaluate Live & Voice Agents in ADK](https://developers.googleblog.com/how-to-evaluate-live-voice-agents-in-adk/) - Evaluates a live voice agent with fixed scenarios, user personas and ADK Web inspection, using ADK 2 Workflow imports.
 
+**Community articles:**
+
+- 🔴 [Google Cloud CLI Remote MCP Server (Part 3): Human-in-the-Loop (HITL) Cloud Remediation on Cloud Run](https://medium.com/google-cloud/google-cloud-cli-remote-mcp-server-part-3-human-in-the-loop-hitl-cloud-remediation-on-cloud-cb4b7bcee23f) - Six-node ADK 2 Workflow pauses for approval with RequestInput and resumes through VertexAiSessionService on Cloud Run, with timeout handling.
+- 🟡 [Upgrading Google ADK to 2.0 on a Cloud SQL Postgres Backend: The Three Things That Bit Us](https://dev.to/toyama0919/upgrading-google-adk-to-20-on-a-cloud-sql-postgres-backend-the-three-things-that-bit-us-43ff) - Covers the asyncpg URL change, new event columns that cause silent 500 errors, and the optional v1 schema migration.
+- 🟡 [Google ADK 2.0 Tutorial (#3d): Application DB & user: State](https://medium.com/google-cloud/adk2-0-101-3d-application-db-user-state-072863c8b843) - Keeps Firestore user data apart from the ADK session store and hydrates user: state with a dual-write update pattern.
+- 🔴 [ADK Agent Identity on Google Cloud: Separate Identities, Separate Blast Radius](https://medium.com/google-cloud/adk-agent-identity-on-google-cloud-separate-identities-separate-blast-radius-607fce4c0b76) - Gives each Cloud Run ADK agent its own service account, then tests delegation and traces to show the blast radius.
 
 ### Video Content
 
 - 🟡 [ADK Community Calls playlist](https://www.youtube.com/playlist?list=PLwi6PfxEP7zZbBPmWiZ8QbPcuKyAY5RR3) - Official monthly ADK community calls: release news, demos and Q&A (latest: [October 2026 – Gemini 4 Argon in ADK, Model Consult, Skill Lifecycle](https://www.youtube.com/watch?v=hdcVOXKMpIY)).
+- 🟡 [Graph Engineering with ADK](https://www.youtube.com/watch?v=Mzr7byMFy_4) - Builds a marathon workflow in ADK 2 with fan-out, join nodes and routers, then compares static and dynamic graphs.
+- 🟡 [Build a real-time voice AI agent with Google ADK and Gemini Live API](https://www.youtube.com/watch?v=yQEKMsCtsmE) - Shows an ADK Agent, Runner and in-memory Session streaming audio both ways through LiveRequestQueue, with send_realtime versus send_content.
+- 🟢 [Build Your First Google ADK Agent: Setup, LiteLLM Swapping & Web UI](https://www.youtube.com/watch?v=gFA9fKOOqhc) - Installs ADK 2, builds a first agent, swaps models through LiteLLM and tests in the web UI, using 2.12.0 code.
+- 🟡 [Google ADK Internals: Sessions, Runners & Event-Driven Architecture](https://www.youtube.com/watch?v=Z1F5pw2GwLA) - Explains the ADK Runner, Session and event stream behind adk web, covering session IDs, user IDs and state.
+- 🟡 [Deploy Google ADK Agents to Agent Runtime (Agent Platform)](https://www.youtube.com/watch?v=O-VqzvXV99A) - Deploys an ADK agent to Agent Runtime with ADK CLI, then tests it in the Playground using a BigQuery sample.
+- 🟡 [Google ADK Evaluations Explained: Test & Evaluate AI Agents](https://www.youtube.com/watch?v=XNX-H7TrTXc) - Covers ADK evaluation: eval sets, test cases, quality criteria and checking agent responses, following the adk.dev evaluation guide.
+- 🔴 [Build AI Agents For Scale: Google ADK, Temporal & Supermemory](https://www.youtube.com/watch?v=XpGlLdJNz7Y) - Builds a GitHub Actions failure-triage agent on ADK 2.12 with Temporal durable execution, Supermemory recall and local Gemma 4.
 
 ## 🏆 ADK Hackathons & Challenges
 
