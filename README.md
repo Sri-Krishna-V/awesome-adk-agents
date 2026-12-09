@@ -348,6 +348,7 @@ Tutorial examples from [awesome-llm-apps](https://github.com/Shubhamsaboo/awesom
 **Official Google posts:**
 
 - 🟡 [Announcing ADK for Go 2.0](https://developers.googleblog.com/announcing-adk-go-20) - Clearest official explanation of the ADK 2.0 model: graph-based workflow engine, human-in-the-loop pause/resume, dynamic nodes, retries, and Chat/Task/SingleTurn agent modes.
+- 🟡 [Graph Workflows in ADK: Everything You Need to Know](https://cloud.google.com/blog/topics/developers-practitioners/graph-workflows-in-adk-everything-you-need-to-know) - Builds a refund workflow with ADK's Workflow API: JoinNode fan-out, routers, RequestInput human review, parallel workers and dynamic nodes.
 - 🟡 [Designing Custom Evaluation Metrics in ADK for NL2SQL Data Agents](https://cloud.google.com/blog/topics/developers-practitioners/designing-custom-evaluation-metrics-in-adk-for-nl2sql-data-agents/) - Builds a custom ADK metric that compares SQL result sets semantically, alongside trajectory and rubric criteria run with adk eval.
 - 🟡 [Build Cross-Language Multi-Agent Team with ADK and A2A](https://developers.googleblog.com/build-cross-language-multi-agent-team-with-google-agent-development-kit-and-a2a/) - Python extraction agent plus Go compliance validator orchestrated over A2A with a manual-review fallback.
 - 🔴 [Build zero-trust AI agents with Google's Agent Development Kit](https://developers.googleblog.com/build-zero-trust-ai-agents-with-googles-agent-development-kit/) - Prompt-injection-resistant agent with signed database writes, gVisor sandboxing and deterministic checks in CI.
@@ -360,6 +361,7 @@ Tutorial examples from [awesome-llm-apps](https://github.com/Shubhamsaboo/awesom
 - 🟡 [Upgrading Google ADK to 2.0 on a Cloud SQL Postgres Backend: The Three Things That Bit Us](https://dev.to/toyama0919/upgrading-google-adk-to-20-on-a-cloud-sql-postgres-backend-the-three-things-that-bit-us-43ff) - Covers the asyncpg URL change, new event columns that cause silent 500 errors, and the optional v1 schema migration.
 - 🟡 [Google ADK 2.0 Tutorial (#3d): Application DB & user: State](https://medium.com/google-cloud/adk2-0-101-3d-application-db-user-state-072863c8b843) - Keeps Firestore user data apart from the ADK session store and hydrates user: state with a dual-write update pattern.
 - 🔴 [ADK Agent Identity on Google Cloud: Separate Identities, Separate Blast Radius](https://medium.com/google-cloud/adk-agent-identity-on-google-cloud-separate-identities-separate-blast-radius-607fce4c0b76) - Gives each Cloud Run ADK agent its own service account, then tests delegation and traces to show the blast radius.
+- 🟡 [Dynamic MCP Server Discovery on Google Cloud](https://leoy.blog/posts/dynamic-mcp-server-discovery/) - Resolves MCP server URLs at runtime from Agent Registry instead of hardcoding them, using ADK's `agent_registry` integration and a custom `BaseToolset`.
 
 ### Video Content
 
