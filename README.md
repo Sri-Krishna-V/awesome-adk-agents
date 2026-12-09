@@ -42,6 +42,7 @@ _Google's official ADK repositories and the protocol ADK builds on_
 - [google/adk-recipes](https://github.com/google/adk-recipes) - Official runnable recipes: core patterns, contributed agents in five languages, and vertical skill plugins (formerly adk-samples).
 - [google/agents-cli](https://github.com/google/agents-cli) - CLI and skills that let a coding agent scaffold, evaluate, deploy and observe ADK agents on Google Cloud; successor to Agent Starter Pack.
 - [google/adk-python-community](https://github.com/google/adk-python-community) - Community-contributed ADK tools, service integrations and deployment scripts (`pip install google-adk-community`).
+- [google/mantis](https://github.com/google/mantis) - Security skills for coding agents plus an ADK 2 reference harness that threat-models, reviews, reproduces in a sandbox, and patches vulnerabilities.
 - [a2aproject/A2A](https://github.com/a2aproject/A2A) - The Agent2Agent open protocol (v1.0) for interoperable agents, supported natively by ADK.
 
 ## 🍳 Official Recipes
@@ -84,6 +85,8 @@ _Google ADK recipes repository (formerly adk-samples) - educational and demonstr
 - 🟡 [Retail Product Search](https://github.com/google/adk-recipes/tree/main/contrib/python/retail-product-search) - Semantic product search agent using Vector Search 2.0 and BigQuery, deployable to Agent Runtime, Gemini Enterprise, or Cloud Run.
 - 🟡 [Retail Virtual Try-On](https://github.com/google/adk-recipes/tree/main/contrib/python/retail-virtual-tryon) - Virtual try-on agent producing still images with Gemini image models and 8-second catwalk videos with Veo.
 - 🟡 [Staged UI Widgets](https://github.com/google/adk-recipes/tree/main/contrib/python/staged-ui-widgets) - Shopping agent that renders A2UI widgets (product cards, comparison tables, timelines, charts) by staging payloads in session state and emitting them in one after-agent callback.
+- 🟡 [Code Security Fixer](https://github.com/google/adk-recipes/tree/main/contrib/python/code-security-fixer) 🏭 - ADK 2.0 graph workflow where Gemini proposes patches and a Bandit-plus-tests validator keeps only fixes, shown on Django path-traversal CVEs.
+- 🟡 [Evolutionary LLM Optimizer](https://github.com/google/adk-recipes/tree/main/contrib/python/evolutionary-llm-optimizer) 🏭 - ADK 2.0 workflow where Gemini proposes cheaper SQL rewrites and a sandboxed verifier proves identical results and meters bytes scanned on DuckDB or BigQuery.
 
 ### Other Language Recipes
 
@@ -145,7 +148,8 @@ _Agents built by the maintainer of this list._
 
 - 🟡 [derailed-dash/rickbot-adk](https://github.com/derailed-dash/rickbot-adk) 🏭 - Multi-personality chatbot with FastAPI backend, Next.js UI, OAuth, and multi-agent RAG/search architecture.
 - 🔴 [kweinmeister/agentic-trading](https://github.com/kweinmeister/agentic-trading) 🏭 - Trading simulation where an AlphaBot trading agent and a RiskGuard risk agent talk over A2A, with Dockerfiles and Cloud Build configs. Informational only.
-- 🔴 [vladkol/crm-data-agent](https://github.com/vladkol/crm-data-agent) 🏭 - Multi-agent RAG and NL2SQL over Salesforce data with Cloud Run scripts. Reference only: pinned to ADK 1.3 and old Gemini models (June 2025).
+- 🔴 [achetronic/magec](https://github.com/achetronic/magec) 🏭 - Go multi-agent platform whose visual flow graphs compile to ADK 2 workflow agents, with voice and Telegram clients, A2A and Docker Compose.
+- 🔴 [K-Dense-AI/agentic-data-scientist](https://github.com/K-Dense-AI/agentic-data-scientist) - Data science workflow on ADK 2.5 that plans, runs analysis through Claude Code, validates against success criteria and revises the plan; installs as a CLI.
 - 🟡 [seehiong/adk-web-multi-agent](https://github.com/seehiong/adk-web-multi-agent) - Multi-agent system with Google ADK and OpenRouter models coordinating specialist agents to query PostgreSQL (via MCP Toolbox) and Data Commons.
 - 🟡 [Self-Improving Agent Skills](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/self-improving-agent-skills) - Three ADK agents execute, analyze and mutate an agent skill in a loop, with a FastAPI backend and Next.js UI.
 
@@ -156,15 +160,18 @@ _Agents built by the maintainer of this list._
 - 🔴 [volcengine/veadk-python](https://github.com/volcengine/veadk-python) 🏭 - Volcengine's agent development kit layered on Google ADK, with Volcengine model, memory, tracing and AgentKit deployment integrations; Go port: [volcengine/veadk-go](https://github.com/volcengine/veadk-go).
 - 🔴 [yaalalabs/agent-kernel](https://github.com/yaalalabs/agent-kernel) 🏭 - Runtime that runs Google ADK, LangGraph, CrewAI, OpenAI Agents SDK and others side by side, adding governance, pause/resume, sessions and multi-cloud deployment.
 - 🔴 [opensage-agent/opensage-adk](https://github.com/opensage-agent/opensage-adk) - Research kit on ADK where the model creates its own agent topology, synthesizes toolsets and manages structured memory at runtime (paper and docs linked; pinned to ADK 1.x).
+- 🔴 [kagent-dev/kagent](https://github.com/kagent-dev/kagent) 🏭 - CNCF Kubernetes-native agent framework with controller, Helm charts, A2A and MCP APIs, and Python and Go ADK agent runtimes.
+- 🟡 [VeloceAI/agent-adapter](https://github.com/VeloceAI/agent-adapter) - Python library that turns plain functions into ADK tools that also run in 18 other frameworks, with approvals, budgets and traces.
 
 ### UI, Protocols & Runtimes
 
 - 🟡 [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) - The AG-UI agent-to-frontend protocol; its ADK middleware (Python, JS, TypeScript) streams ADK agents to AG-UI clients.
 - 🟡 [CopilotKit/CopilotKit](https://github.com/CopilotKit/CopilotKit) - Frontend stack for agents and generative UI, with an ADK + Angular starter (`examples/integrations/adk-angular`).
+- 🟡 [a2ui-project/a2ui](https://github.com/a2ui-project/a2ui) - Open protocol for agent-generated native UIs, with an `a2ui-adk` Python package and an ADK restaurant-finder sample served over A2A.
 - 🟡 [trendmicro/adk-agui-middleware](https://github.com/trendmicro/adk-agui-middleware) - Python middleware bridging Google ADK agents with the AG-UI protocol via Server-Sent Events for real-time agent interactions in frontend applications.
 - 🟡 [neo-fetch/draw-your-agents](https://github.com/neo-fetch/draw-your-agents) - Browser-based visual builder that compiles drag-and-drop agent graphs (or draw.io XML) into runnable ADK 2.0 graph-workflow projects, or LangGraph (AGPL-3.0).
 - 🔴 [Atmosphere/atmosphere](https://github.com/Atmosphere/atmosphere) - Portable JVM agent runtime whose `atmosphere-adk` module bridges ADK Java agent streams to WebSocket, SSE and gRPC clients.
-- 🔴 [Temporal ADK agent samples](https://github.com/temporalio/samples-python/tree/main/google_adk_agents) - Run ADK agents durably inside Temporal workflows; the integration ships as the `temporalio-google-adk` package.
+- 🔴 [Temporal ADK agent samples](https://github.com/temporalio/samples-python/tree/main/google_adk_agents) - Run ADK agents durably inside Temporal workflows; the integration ships as the [`temporalio-google-adk`](https://github.com/temporalio/ai-integrations/tree/main/python/google_adk) package.
 - 🔴 [lemony-ai/cascadeflow](https://github.com/lemony-ai/cascadeflow) 🏭 - Cascading runtime that optimizes cost, latency, quality, and policy decisions inside the agent loop, with a Google ADK integration and support for 17+ model providers.
 - 🟡 [AI Dashboard Canvas Agent](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/generative_ui_agents/ai-dashboard-canvas-agent) - Canvas dashboard where an ADK agent writes live charts and metrics through AG-UI and CopilotKit in a Next.js app.
 - 🟡 [AI Financial Coach Agent (AG-UI)](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/generative_ui_agents/ai-financial-coach-agent) - Budget, savings and debt coach built from ADK agents, with AG-UI and CopilotKit rendering results as interactive Next.js cards.
@@ -180,6 +187,7 @@ _Agents built by the maintainer of this list._
 - 🟡 [monocle2ai/monocle](https://github.com/monocle2ai/monocle) - OpenTelemetry-based GenAI tracing framework with ADK support and a sample ADK travel agent.
 - 🟡 [grafana/agento11y](https://github.com/grafana/agento11y) - Grafana Agent Observability SDK with ADK helpers for Python, TypeScript, Go and Java that map ADK callbacks to generation and tool recordings.
 - 🟡 [arklexai/arksim](https://github.com/arklexai/arksim) - Multi-turn simulation testing where LLM-driven synthetic users converse with your agent to find failures before production; includes an ADK example.
+- 🟡 [Promptfoo ADK example](https://github.com/promptfoo/promptfoo/tree/main/examples/integration-google-adk) - Evaluates ADK 2.x agents as an in-process Python provider, using native OpenTelemetry traces and trajectory assertions over tool calls.
 - 🟡 [trustabl/agent-reliability-analyzer](https://github.com/trustabl/agent-reliability-analyzer) - Local, deterministic static scanner (340+ rules) that finds and fixes agent reliability failures, with deep Google ADK coverage.
 - 🟡 [ThreeMoonsLab/agents-shipgate](https://github.com/ThreeMoonsLab/agents-shipgate) - Deterministic merge gate performing local-first, static Tool-Use Readiness review for MCP, OpenAPI, and SDK tool surfaces, including Google ADK Python and YAML configs (CLI + GitHub Action).
 - 🟡 [pipelab-org/pipelock](https://github.com/pipelab-org/pipelock) - Open-source agent firewall for MCP and agent egress (exfiltration, SSRF and prompt-injection scanning, signed action receipts) with a Google ADK guide.
@@ -190,14 +198,16 @@ _Agents built by the maintainer of this list._
 - 🟡 [ceodaradigu/proofline-agent](https://github.com/ceodaradigu/proofline-agent) 🏭 - Evidence-first Google ADK agent that blocks external action until fresh authoritative evidence passes a deterministic four-state gate and explicit human approval, with Cloud Run deployment and unit tests.
 - 🟢 [Vulnify ADK tool-approval example](https://github.com/vulnify/vulnify-examples/tree/main/google-adk) - A `before_tool_callback` that checks each tool call with Vulnify: allow, hold for human review, or block. Runs offline in mock mode without API keys, with pytest tests.
 - 🟡 [Cygnux-Labs/Tracekit](https://github.com/Cygnux-Labs/Tracekit) - ADK plugin that sends every tool call to a separate signer to allow, deny or hold for a person, logged in a signed, offline-verifiable hash chain.
+- 🟡 [JourneyGraph ADK trace comparison example](https://github.com/GermanGerken/journeygraph/tree/main/examples/google-adk) - Compares two versions of an ADK agent from its OpenTelemetry spans, reporting tool error rates and new loops; runs offline without keys.
 - 🟡 [Nikhilbharti284/adk-ifc-guard](https://github.com/Nikhilbharti284/adk-ifc-guard) - Information-flow control plugin that tracks tainted data across tools and AgentTool handoffs in a SQLite ledger, with tool allowlists.
 
 ### Memory, Session & Storage
 
-- 🟡 [vectorize-io/hindsight](https://github.com/vectorize-io/hindsight) - Agent memory that learns; its ADK integration implements `BaseMemoryService` (retain on session end, recall on search) plus explicit tool wrappers.
+- 🟡 [hindsightai/hindsight](https://github.com/hindsightai/hindsight) - Agent memory that learns; its ADK integration implements `BaseMemoryService` (retain on session end, recall on search) plus explicit tool wrappers.
 - 🟡 [Memanto ADK memory service](https://github.com/moorcheh-ai/memanto/tree/main/integrations/google-adk) - Drop-in ADK memory service that extracts typed memories (preferences, facts, decisions) from turns, replacing `InMemoryMemoryService`.
+- 🟡 [Zep ADK integration](https://github.com/getzep/zep/tree/main/integrations/adk) - Long-term memory for ADK agents through the `zep-adk` package: a graph search tool and `ZepMemoryService`, in Python, TypeScript and Go.
+- 🟡 [neo4j-labs/agent-memory](https://github.com/neo4j-labs/agent-memory) - Graph-native agent memory on Neo4j; its `google-adk` extra provides `Neo4jMemoryService`, an ADK 2.x memory service, with a demo app.
 - 🟡 [achetronic/adk-utils-go](https://github.com/achetronic/adk-utils-go) 🏭 - Go utilities for ADK: OpenAI and Anthropic model clients, Redis sessions, PostgreSQL + pgvector long-term memory, filesystem artifacts and a context-window guard plugin.
-- 🟡 [edu010101/adk-extra-services](https://github.com/edu010101/adk-extra-services) - Python package with extra ADK session (Redis, MongoDB) and artifact (S3, Azure, Supabase, local) backends. Last updated October 2025: lacks `list_artifact_versions` and `get_artifact_version`.
 - 🟡 [ADK Career Coach Agent with Memory](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_llm_apps/llm_apps_with_memory_tutorials/adk_career_coach_agent_memory) - Streamlit career coach where an ADK orchestrator routes to resume, interview, skills and salary sub-agents, with Mem0 and Qdrant memory.
 
 ### Domain-Specific Applications
@@ -210,7 +220,6 @@ _Agents built by the maintainer of this list._
 - 🟡 [AI Trends Analysis Pipeline](https://github.com/Astrodevil/ADK-Agent-Examples/tree/main/analyzer_agent) - Comprehensive AI analysis pipeline using Exa Search, Tavily Search, Firecrawl and Nebius AI.
 - 🟡 [Job Finder Agent](https://github.com/Astrodevil/ADK-Agent-Examples/tree/main/jobfinder_agent) - Sequential Agent using Mistral OCR, Linkup API and Nebius AI.
 - 🟢 [Email ADK Agent](https://github.com/Astrodevil/ADK-Agent-Examples/tree/main/email_adk_agent) - Email management and automation agent using Resend API.
-- 🟡 [serkanh/sre-bot](https://github.com/serkanh/sre-bot) 🏭 - SRE/DevOps bot built on Google ADK for intelligent infrastructure management and incident response.
 - 🟡 [sreekarrs/JobSearch-Agent](https://github.com/sreekarrs/JobSearch-Agent) 🏭 - Job search automation built around a LinkedIn scraper, with ADK agents that parse job details and generate tailored CVs and cover letters; Docker and deploy workflow included.
 - 🟡 [akajammythakkar/adk_hiring_agent](https://github.com/akajammythakkar/adk_hiring_agent) - AI-powered hiring agent using Google ADK and Gemini to analyze resumes, assess skills, and match candidates via multi-agent collaboration.
 - 🟡 [Anubhob435/Ai-Agents-EditorHouse](https://github.com/Anubhob435/Ai-Agents-EditorHouse) - Multi-agent book creation system using Google ADK that plans, writes, edits, illustrates, and compiles complete books from a single topic prompt with MongoDB metadata tracking.
@@ -243,10 +252,10 @@ _Comprehensive guides, tutorials, and educational content_
 
 ### Quickstart Courses
 
-- 🟡 [bhancockio/agent2agent](https://github.com/bhancockio/agent2agent) - Brandon Hancock's crash course on agent-to-agent (A2A) communication with ADK with [YouTube](https://www.youtube.com/watch?v=mFkw3p5qSuA&t=172s) tutorial.
-- 🟢 [chongdashu/adk-made-simple](https://github.com/chongdashu/adk-made-simple) - From basics to A2A integration with real world applications and projects.
+- 🟡 [bhancockio/agent2agent](https://github.com/bhancockio/agent2agent) - Brandon Hancock's crash course on agent-to-agent (A2A) communication with ADK. Needs `a2a-sdk<1`.
 - 🟡 [arjunprabhulal/google-adk-masterclass](https://github.com/arjunprabhulal/google-adk-masterclass) - 20-module masterclass covering ADK basics through advanced topics including MCP, Vertex AI, and production deployment.
 - 🟡 [omerbsezer/Fast-LLM-Agent-MCP](https://github.com/omerbsezer/Fast-LLM-Agent-MCP) - Comprehensive resource covering LLMs, RAG, fine-tuning, agents, MCP, and Google ADK both theoretically and practically with reference documents.
+- 🟢 [campusx-official/google-adk-course](https://github.com/campusx-official/google-adk-course) - Companion code for the CampusX ADK course: tools, MCP, sessions, state, memory, callbacks, streaming and graph workflows on ADK 2.12.
 
 ### Official Hands-on Learning
 
@@ -254,10 +263,14 @@ _Comprehensive guides, tutorials, and educational content_
 
 - 🟢 [Google ADK Codelabs](https://codelabs.developers.google.com/?text=ADK) - Interactive, guided tutorials with hands-on coding exercises from Google.
 - 🟡 [ADK 2 Orchestration: Graph, Collaborative & Dynamic Workflows](https://codelabs.developers.google.com/adk2/instructions) - About 50-minute Colab codelab teaching ADK 2.0 graph, collaborative (chat, single-turn, task) and dynamic workflows by building a race-day coach, one runnable step at a time.
+- 🔴 [Long-Running Agents with ADK 2 — triggers, resumable runs, workflows and a human in the loop](https://codelabs.developers.google.com/codelabs/long-running-agents/instructions) - Six chapters on triggers, memory, event compaction, LongRunningFunctionTool resumability, tool callbacks and Workflow interrupts that pause for a person.
 - 🟢 [Build Your First ADK Agent Workforce](https://cloud.google.com/blog/topics/developers-practitioners/build-your-first-adk-agent-workforce) - Learning path with 3 official codelabs: building autonomous agents, empowering agents with tools, and orchestrating multi-agent systems.
 - 🟡 [Building ADK Agents with Skills and Tools (Next '26 Developer Keynote)](https://codelabs.developers.google.com/next26/dev-keynote/building-agents-with-skills) - Codelab building a marathon-planner agent with a modular prompt, `SkillToolset` and Google Maps MCP tools, tested in `adk web` and deployed to Agent Runtime.
 - 🟡 [Building a Multi-Agent System using Gemini and Gemma models](https://codelabs.developers.google.com/next26/multi-agent-system) - Researcher, Judge, Content Builder and Orchestrator agents wired with workflow agents, `RemoteA2aAgent` and a Gemma model on a Cloud Run GPU.
+- 🟡 [Getting Started with MCP & A2A with ADK](https://codelabs.developers.google.com/getting-started-mcp-a2a-adk) - Codelab building a currency MCP server, an A2A currency agent and a travel agent in Python (`a2a-sdk` 1.x), run locally and on Cloud Run.
+- 🔴 [Productionizing MCP, A2A & ADK on Google Cloud](https://codelabs.developers.google.com/productionizing-mcp-a2a-adk) 🏭 - Follow-up codelab moving that system to Agent Runtime with Agent Registry, Agent Gateway, Model Armor guardrails, distributed traces and `adk eval`.
 - 🟡 [Stateful Data Science Agent on Agent Runtime](https://codelabs.developers.google.com/next26/adk-deploy-scale) 🏭 - Codelab deploying a BigQuery data-science agent with Memory Bank and Cloud Trace to Agent Runtime with `adk deploy`.
+- 🟡 [Table for N: Agent Eval and the Self-Evolving Loop with ADK](https://codelabs.developers.google.com/codelabs/table-for-n/instructions) - Eight-part lab on `adk eval` custom metrics, LLM judges, `adk optimize` (GEPA) and a self-evolving ADK 2 Workflow loop with a ship gate.
 - 🟡 [Frontend Experiences with ADK and A2UI](https://codelabs.developers.google.com/next26/adk-a2ui) - Short codelab where an ADK agent replies with A2UI JSON that `adk web` renders as cards, lists and buttons.
 - 🟢 [Build AI Agents with ADK for Java](https://codelabs.developers.google.com/adk-java-getting-started) - Codelab building persona, tool, sub-agent and workflow agents in Java.
 - 🔴 [GoogleCloudPlatform/race-condition](https://github.com/GoogleCloudPlatform/race-condition) - Multi-agent marathon simulation (ADK, Gemini, A2A, Go/Python/Angular) from the Google Cloud Next '26 Developer Keynote.
@@ -267,9 +280,6 @@ _Comprehensive guides, tutorials, and educational content_
 
 - 🟡 [mongodb-developer/MongoDB-ADK-Agents](https://github.com/mongodb-developer/MongoDB-ADK-Agents) - Official MongoDB grocery shopping agent with Atlas Vector Search, updated for ADK 2.x, with a complete dataset and step-by-step setup.
 - 🟡 [kweinmeister/agent-design-patterns](https://github.com/kweinmeister/agent-design-patterns) - Executable cookbook of agent architecture patterns using ADK and Gemini, with a published guide.
-- 🟢 [meteatamel/adk-demos](https://github.com/meteatamel/adk-demos/) - Collection of demos and tutorials for Google's Agent Development Kit.
-- 🟡 [sokart/adk-walkthrough](https://github.com/sokart/adk-walkthrough) - Step-by-step guides and examples using the open-source Python ADK framework.
-- 🟡 [thomas-chong/google-adk-visual-agent-builder-demo](https://github.com/thomas-chong/google-adk-visual-agent-builder-demo) - Complete demo of Google ADK Visual Agent Builder with a multi-agent research system walkthrough.
 - 🟡 [lavinigam-gcp/build-with-adk](https://github.com/lavinigam-gcp/build-with-adk) 🏭 - Design patterns and production-ready architectures for building multi-agent AI systems with Google ADK on Cloud Run, Vertex AI, and AI Studio.
 - 🟡 [Give a Google ADK agent per-user OAuth tools with Scalekit](https://docs.scalekit.com/agentkit/examples/google-adk/) - Scalekit guide to a Gmail-reading ADK agent with per-user OAuth tools, from native ADK tools or a Scalekit MCP server through `McpToolset`. Sample code: [scalekit-inc/google-adk-agent-example](https://github.com/scalekit-inc/google-adk-agent-example).
 
@@ -339,14 +349,31 @@ Tutorial examples from [awesome-llm-apps](https://github.com/Shubhamsaboo/awesom
 **Official Google posts:**
 
 - 🟡 [Announcing ADK for Go 2.0](https://developers.googleblog.com/announcing-adk-go-20) - Clearest official explanation of the ADK 2.0 model: graph-based workflow engine, human-in-the-loop pause/resume, dynamic nodes, retries, and Chat/Task/SingleTurn agent modes.
-- 🟡 [Hill-Climbing Agent Quality with Agents CLI Evaluation](https://developers.googleblog.com/hill-climbing-agent-quality-with-agents-cli-evaluation/) - Baseline evals, regression checks, model comparison, nightly runs and automated prompt tuning with Agents CLI.
+- 🟡 [Graph Workflows in ADK: Everything You Need to Know](https://cloud.google.com/blog/topics/developers-practitioners/graph-workflows-in-adk-everything-you-need-to-know) - Builds a refund workflow with ADK's Workflow API: JoinNode fan-out, routers, RequestInput human review, parallel workers and dynamic nodes.
+- 🟡 [Designing Custom Evaluation Metrics in ADK for NL2SQL Data Agents](https://cloud.google.com/blog/topics/developers-practitioners/designing-custom-evaluation-metrics-in-adk-for-nl2sql-data-agents/) - Builds a custom ADK metric that compares SQL result sets semantically, alongside trajectory and rubric criteria run with adk eval.
 - 🟡 [Build Cross-Language Multi-Agent Team with ADK and A2A](https://developers.googleblog.com/build-cross-language-multi-agent-team-with-google-agent-development-kit-and-a2a/) - Python extraction agent plus Go compliance validator orchestrated over A2A with a manual-review fallback.
 - 🔴 [Build zero-trust AI agents with Google's Agent Development Kit](https://developers.googleblog.com/build-zero-trust-ai-agents-with-googles-agent-development-kit/) - Prompt-injection-resistant agent with signed database writes, gVisor sandboxing and deterministic checks in CI.
+- 🔴 [Step by Step guide: Build a Voice Agent That Never Goes Silent using ADK](https://developers.googleblog.com/step-by-step-guide-build-a-voice-agent-that-never-goes-silent-using-adk/) - Streaming tools, background execution and response_scheduling keep a Gemini Live voice agent talking while slow tool calls run.
+- 🟡 [How to Evaluate Live & Voice Agents in ADK](https://developers.googleblog.com/how-to-evaluate-live-voice-agents-in-adk/) - Evaluates a live voice agent with fixed scenarios, user personas and ADK Web inspection, using ADK 2 Workflow imports.
 
+**Community articles:**
+
+- 🔴 [Google Cloud CLI Remote MCP Server (Part 3): Human-in-the-Loop (HITL) Cloud Remediation on Cloud Run](https://medium.com/google-cloud/google-cloud-cli-remote-mcp-server-part-3-human-in-the-loop-hitl-cloud-remediation-on-cloud-cb4b7bcee23f) - Six-node ADK 2 Workflow pauses for approval with RequestInput and resumes through VertexAiSessionService on Cloud Run, with timeout handling.
+- 🟡 [Upgrading Google ADK to 2.0 on a Cloud SQL Postgres Backend: The Three Things That Bit Us](https://dev.to/toyama0919/upgrading-google-adk-to-20-on-a-cloud-sql-postgres-backend-the-three-things-that-bit-us-43ff) - Covers the asyncpg URL change, new event columns that cause silent 500 errors, and the optional v1 schema migration.
+- 🟡 [Google ADK 2.0 Tutorial (#3d): Application DB & user: State](https://medium.com/google-cloud/adk2-0-101-3d-application-db-user-state-072863c8b843) - Keeps Firestore user data apart from the ADK session store and hydrates user: state with a dual-write update pattern.
+- 🔴 [ADK Agent Identity on Google Cloud: Separate Identities, Separate Blast Radius](https://medium.com/google-cloud/adk-agent-identity-on-google-cloud-separate-identities-separate-blast-radius-607fce4c0b76) - Gives each Cloud Run ADK agent its own service account, then tests delegation and traces to show the blast radius.
+- 🟡 [Dynamic MCP Server Discovery on Google Cloud](https://leoy.blog/posts/dynamic-mcp-server-discovery/) - Resolves MCP server URLs at runtime from Agent Registry instead of hardcoding them, using ADK's `agent_registry` integration and a custom `BaseToolset`.
 
 ### Video Content
 
 - 🟡 [ADK Community Calls playlist](https://www.youtube.com/playlist?list=PLwi6PfxEP7zZbBPmWiZ8QbPcuKyAY5RR3) - Official monthly ADK community calls: release news, demos and Q&A (latest: [October 2026 – Gemini 4 Argon in ADK, Model Consult, Skill Lifecycle](https://www.youtube.com/watch?v=hdcVOXKMpIY)).
+- 🟡 [Graph Engineering with ADK](https://www.youtube.com/watch?v=Mzr7byMFy_4) - Builds a marathon workflow in ADK 2 with fan-out, join nodes and routers, then compares static and dynamic graphs.
+- 🟡 [Build a real-time voice AI agent with Google ADK and Gemini Live API](https://www.youtube.com/watch?v=yQEKMsCtsmE) - Shows an ADK Agent, Runner and in-memory Session streaming audio both ways through LiveRequestQueue, with send_realtime versus send_content.
+- 🟢 [Build Your First Google ADK Agent: Setup, LiteLLM Swapping & Web UI](https://www.youtube.com/watch?v=gFA9fKOOqhc) - Installs ADK 2, builds a first agent, swaps models through LiteLLM and tests in the web UI, using 2.12.0 code.
+- 🟡 [Google ADK Internals: Sessions, Runners & Event-Driven Architecture](https://www.youtube.com/watch?v=Z1F5pw2GwLA) - Explains the ADK Runner, Session and event stream behind adk web, covering session IDs, user IDs and state.
+- 🟡 [Deploy Google ADK Agents to Agent Runtime (Agent Platform)](https://www.youtube.com/watch?v=O-VqzvXV99A) - Deploys an ADK agent to Agent Runtime with ADK CLI, then tests it in the Playground using a BigQuery sample.
+- 🟡 [Google ADK Evaluations Explained: Test & Evaluate AI Agents](https://www.youtube.com/watch?v=XNX-H7TrTXc) - Covers ADK evaluation: eval sets, test cases, quality criteria and checking agent responses, following the adk.dev evaluation guide.
+- 🔴 [Build AI Agents For Scale: Google ADK, Temporal & Supermemory](https://www.youtube.com/watch?v=XpGlLdJNz7Y) - Builds a GitHub Actions failure-triage agent on ADK 2.12 with Temporal durable execution, Supermemory recall and local Gemma 4.
 
 ## 🏆 ADK Hackathons & Challenges
 
@@ -432,7 +459,7 @@ _Film-production agents on Gemini and Google Cloud with partner tracks; ADK was 
 - 🏆 **Grafana Labs - 3rd Place**: [Shot Clock](https://devpost.com/software/shot-clock) - A crew of Gemini agents watches a VFX render farm in Grafana, works out which shots miss the delivery date, proves why, looks at the frame, and prices it. ([source](https://github.com/biyonjose10/shot-clock))
 - 🏆 **Parallel - 1st Place**: [CurrentCut](https://devpost.com/software/currentcut) - The overnight AI edit desk for factual TV. Hand over the night's rushes; wake up to a first cut whose every factual line names the source it was checked against, or says why it has none. ([source](https://github.com/tanaka-cell/currentcut))
 - 🏆 **Parallel - 2nd Place**: [Consentinel](https://devpost.com/software/consentinel) - One registry, two directions hunting unauthorized AI clones of performers worldwide in five languages, clearing studio deliveries before ship. AI finds evidence; humans decide. ([source](https://github.com/PRACHIT27/Consentinel))
-- 🏆 **Parallel - 3rd Place**: [The Boxes](https://devpost.com/software/the-boxes) - Stanley Kubrick's boxes in your pocket. ([source](https://github.com/rapha18th/agentic-cinema-boxes))
+- 🏆 **Parallel - 3rd Place**: [The Boxes](https://devpost.com/software/the-boxes) - Stanley Kubrick's boxes in your pocket.
 - 🏆 **Clickhouse - 1st Place**: [THE GATE](https://devpost.com/software/the-gate-yx5z2b) - Drop a day's footage in. It finds what coverage you're missing, works out if there's time to get it, and tells you what each answer costs. ([source](https://github.com/javaonboard/the-gate))
 - 🏆 **Clickhouse - 2nd Place**: [Retention Room](https://devpost.com/software/retention-room) - Which scene lost them? Retention Room puts playback telemetry and scripts in one room: a Gemini agent queries ClickHouse, rules out a CDN problem, then tells the editor what to trim.
 - 🏆 **Clickhouse - 3rd Place**: [Locaish](https://devpost.com/software/locaish) - The location scout you can send anywhere. ([source](https://github.com/JoshuaA1292/Locaish))
@@ -645,9 +672,5 @@ To add or fix an entry, open a pull request. For a broken or outdated entry, ope
 ## Footnotes
 
 Entries were last re-checked against ADK 2.x in November 2026.
-
-Related lists:
-
-- [tsubasakong/awesome-google-adk](https://github.com/tsubasakong/awesome-google-adk) - Another community-curated list of Google ADK resources (last updated May 2025).
 
 Credits: the Google ADK team for the framework, Brandon Hancock for educational content and tutorials, and community contributors for projects and improvements.
