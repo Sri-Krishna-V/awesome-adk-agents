@@ -145,7 +145,6 @@ _Agents built by the maintainer of this list._
 
 - 🟡 [derailed-dash/rickbot-adk](https://github.com/derailed-dash/rickbot-adk) 🏭 - Multi-personality chatbot with FastAPI backend, Next.js UI, OAuth, and multi-agent RAG/search architecture.
 - 🔴 [kweinmeister/agentic-trading](https://github.com/kweinmeister/agentic-trading) 🏭 - Trading simulation where an AlphaBot trading agent and a RiskGuard risk agent talk over A2A, with Dockerfiles and Cloud Build configs. Informational only.
-- 🔴 [vladkol/crm-data-agent](https://github.com/vladkol/crm-data-agent) 🏭 - Multi-agent RAG and NL2SQL over Salesforce data with Cloud Run scripts. Reference only: pinned to ADK 1.3 and old Gemini models (June 2025).
 - 🟡 [seehiong/adk-web-multi-agent](https://github.com/seehiong/adk-web-multi-agent) - Multi-agent system with Google ADK and OpenRouter models coordinating specialist agents to query PostgreSQL (via MCP Toolbox) and Data Commons.
 - 🟡 [Self-Improving Agent Skills](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/self-improving-agent-skills) - Three ADK agents execute, analyze and mutate an agent skill in a loop, with a FastAPI backend and Next.js UI.
 
@@ -245,7 +244,6 @@ _Comprehensive guides, tutorials, and educational content_
 ### Quickstart Courses
 
 - 🟡 [bhancockio/agent2agent](https://github.com/bhancockio/agent2agent) - Brandon Hancock's crash course on agent-to-agent (A2A) communication with ADK with [YouTube](https://www.youtube.com/watch?v=mFkw3p5qSuA&t=172s) tutorial.
-- 🟢 [chongdashu/adk-made-simple](https://github.com/chongdashu/adk-made-simple) - From basics to A2A integration with real world applications and projects.
 - 🟡 [arjunprabhulal/google-adk-masterclass](https://github.com/arjunprabhulal/google-adk-masterclass) - 20-module masterclass covering ADK basics through advanced topics including MCP, Vertex AI, and production deployment.
 - 🟡 [omerbsezer/Fast-LLM-Agent-MCP](https://github.com/omerbsezer/Fast-LLM-Agent-MCP) - Comprehensive resource covering LLMs, RAG, fine-tuning, agents, MCP, and Google ADK both theoretically and practically with reference documents.
 
@@ -268,8 +266,6 @@ _Comprehensive guides, tutorials, and educational content_
 
 - 🟡 [mongodb-developer/MongoDB-ADK-Agents](https://github.com/mongodb-developer/MongoDB-ADK-Agents) - Official MongoDB grocery shopping agent with Atlas Vector Search, updated for ADK 2.x, with a complete dataset and step-by-step setup.
 - 🟡 [kweinmeister/agent-design-patterns](https://github.com/kweinmeister/agent-design-patterns) - Executable cookbook of agent architecture patterns using ADK and Gemini, with a published guide.
-- 🟢 [meteatamel/adk-demos](https://github.com/meteatamel/adk-demos/) - Collection of demos and tutorials for Google's Agent Development Kit.
-- 🟡 [sokart/adk-walkthrough](https://github.com/sokart/adk-walkthrough) - Step-by-step guides and examples using the open-source Python ADK framework.
 - 🟡 [thomas-chong/google-adk-visual-agent-builder-demo](https://github.com/thomas-chong/google-adk-visual-agent-builder-demo) - Complete demo of Google ADK Visual Agent Builder with a multi-agent research system walkthrough.
 - 🟡 [lavinigam-gcp/build-with-adk](https://github.com/lavinigam-gcp/build-with-adk) 🏭 - Design patterns and production-ready architectures for building multi-agent AI systems with Google ADK on Cloud Run, Vertex AI, and AI Studio.
 - 🟡 [Give a Google ADK agent per-user OAuth tools with Scalekit](https://docs.scalekit.com/agentkit/examples/google-adk/) - Scalekit guide to a Gmail-reading ADK agent with per-user OAuth tools, from native ADK tools or a Scalekit MCP server through `McpToolset`. Sample code: [scalekit-inc/google-adk-agent-example](https://github.com/scalekit-inc/google-adk-agent-example).
