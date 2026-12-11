@@ -230,6 +230,7 @@ _Agents built by the maintainer of this list._
 - 🟡 [Release Radar Agent](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/always_on_agents/release_radar_agent) - Scheduled ADK agent checking requirements.txt or package.json dependencies against GitHub releases for breaking and security changes. Pinned to ADK 1.9.0.
 - 🟡 [Multimodal Agentic RAG](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/multimodal_agentic_rag) - ADK coordinator answers questions with citations from text, URL, PDF, image, audio and video sources using Gemini Embedding 2.
 - 🟡 [Always-on Hacker News Briefing Agent](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/always_on_agents/always_on_hn_briefing_agent) - ADK agent that ranks Hacker News AI stories into a daily brief, triggered through FastAPI by Cloud Scheduler or Pub/Sub.
+- 🟡 [AllRates-Today/currency-agent](https://github.com/AllRates-Today/currency-agent) - ADK agent that answers currency questions with tools from a FastMCP server, exposed over A2A so a second travel-budget agent can delegate to it.
 
 ## 📚 Learning Resources
 
