@@ -185,6 +185,7 @@ _Agents built by the maintainer of this list._
 - 🟡 [mlflow/mlflow](https://github.com/mlflow/mlflow) - AI engineering platform with ADK tracing and `mlflow.genai.scorers.google_adk` scorers for evaluating ADK agents.
 - 🟡 [AgentOps-AI/agentops](https://github.com/AgentOps-AI/agentops) - Agent monitoring and cost tracking with a built-in ADK instrumentor.
 - 🟡 [monocle2ai/monocle](https://github.com/monocle2ai/monocle) - OpenTelemetry-based GenAI tracing framework with ADK support and a sample ADK travel agent.
+- 🟡 [Agnost AI ADK guide](https://docs.agnost.ai/google-adk) - Sends ADK 2.x OpenTelemetry spans to Agnost AI, which judges each session for failures and turns them into eval datasets.
 - 🟡 [grafana/agento11y](https://github.com/grafana/agento11y) - Grafana Agent Observability SDK with ADK helpers for Python, TypeScript, Go and Java that map ADK callbacks to generation and tool recordings.
 - 🟡 [arklexai/arksim](https://github.com/arklexai/arksim) - Multi-turn simulation testing where LLM-driven synthetic users converse with your agent to find failures before production; includes an ADK example.
 - 🟡 [Promptfoo ADK example](https://github.com/promptfoo/promptfoo/tree/main/examples/integration-google-adk) - Evaluates ADK 2.x agents as an in-process Python provider, using native OpenTelemetry traces and trajectory assertions over tool calls.
