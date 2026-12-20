@@ -200,6 +200,7 @@ _Agents built by the maintainer of this list._
 - 🟡 [Cygnux-Labs/Tracekit](https://github.com/Cygnux-Labs/Tracekit) - ADK plugin that sends every tool call to a separate signer to allow, deny or hold for a person, logged in a signed, offline-verifiable hash chain.
 - 🟡 [JourneyGraph ADK trace comparison example](https://github.com/GermanGerken/journeygraph/tree/main/examples/google-adk) - Compares two versions of an ADK agent from its OpenTelemetry spans, reporting tool error rates and new loops; runs offline without keys.
 - 🟡 [Nikhilbharti284/adk-ifc-guard](https://github.com/Nikhilbharti284/adk-ifc-guard) - Information-flow control plugin that tracks tainted data across tools and AgentTool handoffs in a SQLite ledger, with tool allowlists.
+- 🔴 [esploro-group/regulus](https://github.com/esploro-group/regulus) - Java 21 compliance plugins for ADK agents: audit trail, retention, kill switch and model-risk tiering, mapped to FCA, PRA, DORA, EU AI Act and GDPR.
 
 ### Memory, Session & Storage
 
