@@ -282,6 +282,7 @@ _Comprehensive guides, tutorials, and educational content_
 - 🟡 [kweinmeister/agent-design-patterns](https://github.com/kweinmeister/agent-design-patterns) - Executable cookbook of agent architecture patterns using ADK and Gemini, with a published guide.
 - 🟡 [lavinigam-gcp/build-with-adk](https://github.com/lavinigam-gcp/build-with-adk) 🏭 - Design patterns and production-ready architectures for building multi-agent AI systems with Google ADK on Cloud Run, Vertex AI, and AI Studio.
 - 🟡 [Give a Google ADK agent per-user OAuth tools with Scalekit](https://docs.scalekit.com/agentkit/examples/google-adk/) - Scalekit guide to a Gmail-reading ADK agent with per-user OAuth tools, from native ADK tools or a Scalekit MCP server through `McpToolset`. Sample code: [scalekit-inc/google-adk-agent-example](https://github.com/scalekit-inc/google-adk-agent-example).
+- 🟡 [ADK agent in a Browz browser profile](https://github.com/GoBrowz/browz-agent-recipes/tree/main/google-adk) - ADK 2.x `LlmAgent` working in its own persistent browser profile through `McpToolset` with a `tool_filter`, guaranteed session clean-up, and a scripted model for keyless checks.
 
 <details>
 <summary><b>Google ADK crash course and apps from awesome-llm-apps</b> · 21 lessons and 9 apps</summary>
