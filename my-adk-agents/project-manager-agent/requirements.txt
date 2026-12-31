@@ -1,6 +1,6 @@
-google-adk[database]==1.28.1
+google-adk[database]==2.5.0
 yfinance==0.2.56
 psutil==5.9.5
-litellm==1.100.4
+litellm==1.109.0
 google-generativeai==0.8.5
 python-dotenv==1.2.2
